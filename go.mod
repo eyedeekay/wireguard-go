@@ -11,6 +11,11 @@ require (
 )
 
 require (
+	github.com/cretz/bine v0.2.0 // indirect
+	github.com/go-i2p/i2pkeys v0.33.92 // indirect
+	github.com/go-i2p/onramp v0.33.92 // indirect
+	github.com/go-i2p/sam3 v0.33.92 // indirect
 	github.com/google/btree v1.1.2 // indirect
+	github.com/sirupsen/logrus v1.9.3 // indirect
 	golang.org/x/time v0.7.0 // indirect
 )
